@@ -16,7 +16,7 @@ Programa em Python feito para o terminal, que cadastra alunos, calcula as média
 Com o Python 3 instalado, abra o terminal na pasta do projeto e digite:
 
 ```
-python boletim.py
+Boletim_da_turma.py
 ```
 
 Nas notas, use ponto para os decimais (exemplo: `7.5`).
